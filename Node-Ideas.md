@@ -8,3 +8,5 @@ A list of ideas for new node-red nodes.
   Given an array of files and an array of metadata fields/values, SET the EXIF and/or IPTC metadata on the files.
 * RSS Output (JK, 2015-03-16)<br>
   A quick way to produce valid RSS output. Would need to set the correct HTTP headers as well as have an agreed input data schema. This, combined with the RSS "Feedparse" node would allow Yahoo! Pipes style reprocessing of feeds. The most common requirement for this is to add full articles into feeds that normally only supply short summaries.
+* Scheduler (DCJ)<br>
+  a richer node than inject that can be used to set repeating and one off timer events - eg for heating/lighting control. Should have a concept of calendaring (ie day of week, day of month, etc) and also survive / recover in the case of power outages.
