@@ -1,0 +1,1 @@
+The Email node provides both input and output of emails.
