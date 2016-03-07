@@ -18,3 +18,7 @@ There are a number of potential enhancements available to the email node that ca
 * Support for attachment processing.
 * Support for POP3 as well as IMAP.
 * Support for more than just last message processing.
+
+### Related forum posts and issues:
+
+* [Retrieving email attachments using the email input node](https://groups.google.com/d/msg/node-red/UMIJyGVab-A/mLG7quyKBAAJ
