@@ -121,3 +121,5 @@ An example attachment includes:
   }
 }
 ```
+
+* `mailparser` works against POP3 retrieved messages, can it work against IMAP?
