@@ -180,3 +180,8 @@ An example attachment includes:
 * `mailparser` works against POP3 retrieved messages, can it work against IMAP?
 
 Yes.  Testing has shown that using the IMAP library, if we request both HEADER and TEXT parts and then invoke `mailparser.write(message)` for each message part received, we can then call `mailparser.end()` and the parsing occurs as desired.  This means that both POP3 and IMAP can both leverage `mailparser`.
+
+
+### Critical decisions
+
+* Rename `header` to `headers` - The `msg.header` property contains the email headers.  It is suggested that this be renamed to `msg.headers`.
