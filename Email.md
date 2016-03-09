@@ -90,6 +90,9 @@ function processNewMessage(message) {
   send the message onwards for processing down the flow;
 }
 ```
+
+With the above in mind, the next thing to consider is how the above are to be processed.  This breaks into two parts ... POP3 and IMAP.
+
 ---
 
 ### Related forum posts and issues:
