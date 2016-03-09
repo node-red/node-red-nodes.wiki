@@ -1,3 +1,9 @@
+**An active fork of this node is in flight at:**
+
+[https://github.com/nkolban/node-red-nodes](https://github.com/nkolban/node-red-nodes)
+
+----
+
 The Email node provides both input and output of emails.  The node is available on NPM at:
 
 * [node-red-node-email](http://flows.nodered.org/node/node-red-node-email)
@@ -185,3 +191,7 @@ Yes.  Testing has shown that using the IMAP library, if we request both HEADER a
 ### Critical decisions
 
 * Rename `header` to `headers` - The `msg.header` property contains the email headers.  It is suggested that this be renamed to `msg.headers`.
+
+### Major work items before pull-request
+
+* Handle multiple messages available in POP3.
