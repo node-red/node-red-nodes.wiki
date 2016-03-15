@@ -153,6 +153,10 @@ client.on("retr", function(...) {
 client.on("dele", function(...) {
 });
 ```
+* How do we flag IMAP messages?
+
+When we open an inbox we get back a list of supported flags.  These will include `\Deleted`, `\Seen`, `\Draft`, `\Answered` and `\Flagged`.  After processing an email it will always be flagged as `\Seen` however we can also flag it as `\Deleted` or `\Answered`.  Using the `imap` module, we can set flags using the `addFlags` method.
+
 
 * What does the response from a POP3 'list' request look like?
 
