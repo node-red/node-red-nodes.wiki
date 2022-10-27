@@ -1,5 +1,6 @@
 A list of ideas for new node-red nodes.
 
+* [ ] Extend node-red-node-email with an oAuth authentication option (PT, 2022-10-27)<br>
 * [ ] Folder Listing (JK, 2015-03-16)<br>
   A quick, OS independent way to return an array of files and/or folders (using Node.js file system core library maybe)
 * [ ] EXIF/IPTC input node (JK, 2015-03-16)<br>
